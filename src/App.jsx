@@ -11,8 +11,10 @@ function App() {
         <h1>Ola, mundo!</h1>
       </header>
 
-      <div className="flex justify-center">
+      <div className="flex justify-center gap-1">
         <button className="bg-blue-200 p-4 rounded-2xl mt-3 cursor-pointer hover:border border-blue-800" onClick={eviar}>Enviar</button>
+        <button className="bg-blue-200 p-4 rounded-2xl mt-3 cursor-pointer hover:border border-blue-800" onClick={eviar}>Enviar</button>
+       
       </div>
     </>
   )
